@@ -1,0 +1,7 @@
+interface:
+  display_name: "Robotwin Create Benchmark"
+  short_description: "Create and preview RoboTwin benchmark env tasks"
+  default_prompt: "Use $robotwin-create-benchmark to create a RoboTwin benchmark task env, verify render readiness, and review preview images for bad placement."
+
+policy:
+  allow_implicit_invocation: true
